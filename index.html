@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our First Month Together ♥</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="hearts-background">
+        <div class="heart-shape"></div>
+        <div class="heart-shape"></div>
+        <div class="heart-shape"></div>
+        <div class="heart-shape"></div>
+        <div class="heart-shape"></div>
+        <div class="heart-shape"></div>
+    </div>
+
+    <div class="music-player">
+        <button id="musicBtn" onclick="toggleMusic()">🎵 play inside out</button>
+        <audio id="bgMusic" loop>
+            <source src="insideout.m4a" type="audio/mp3">
+        </audio>
+    </div>
+
+    <div class="aesthetic-card">
+        <div class="card-header">
+            <span class="star-icon">✦</span>
+            <span class="date-stamp">chapter 01</span>
+        </div>
+
+        <div class="nicknames-container">
+            <span class="word"></span>
+            <span class="heart-center">♥</span>
+            KoKo
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="card-content">
+            <p class="poetic-text">
+                "Happy 1 Monthsary, my love. Thank you for always being so patient with me, 
+                for spoiling me with your endless warmth, and for loving me just the way I am. 
+                Knowing that I have you by my side makes every single day more beautiful. 
+                You are my favorite constant, my quiet comfort, and my entire world..."
+            </p>
+        </div>
+
+        <div class="card-footer">
+            <p class="milestone-text">forever intertwined with you</p>
+            <span class="love-tag">love</span>
+        </div>
+    </div>
+
+    <script>
+        const music = document.getElementById("bgMusic");
+        const btn = document.getElementById("musicBtn");
+
+        function toggleMusic() {
+            if (music.paused) {
+                music.play().catch(error => console.log("Audio play failed. Check file placement."));
+                btn.innerHTML = "⏸️ pause";
+                btn.classList.add("playing");
+            } else {
+                music.pause();
+                btn.innerHTML = "🎵 play inside out";
+                btn.classList.remove("playing");
+            }
+        }
+    </script>
+</body>
+</html>
