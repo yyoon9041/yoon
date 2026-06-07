@@ -1,0 +1,179 @@
+/* Pink & White Aesthetic Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    letter-spacing: 0.5px;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fff5f6 0%, #ffe3e7 100%);
+    overflow: hidden;
+    color: #6b5b58;
+}
+
+.music-player {
+    position: absolute;
+    bottom: 30px;
+    z-index: 100;
+}
+
+#musicBtn {
+    background: rgba(255, 255, 255, 0.8);
+    color: #ff758f;
+    border: 1px solid rgba(255, 117, 143, 0.3);
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+    cursor: pointer;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 15px rgba(255, 117, 143, 0.1);
+    transition: all 0.3s ease;
+}
+
+#musicBtn:hover {
+    background: #ff758f;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.aesthetic-card {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 45px 35px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(255, 117, 143, 0.08);
+    text-align: center;
+    max-width: 400px;
+    width: 85%;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px);
+    z-index: 10;
+    position: relative;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    color: #ffa6b6;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+}
+
+.star-icon {
+    font-size: 13px;
+    animation: spin 8s infinite linear;
+}
+
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}
+
+.nicknames-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.word {
+    font-size: 32px;
+    font-weight: 300;
+    color: #4a3b39;
+    font-family: 'Georgia', serif;
+}
+
+.heart-center {
+    font-size: 16px;
+    color: #ff758f;
+    animation: pulse 1.5s infinite ease-in-out;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 0.8; }
+    50% { transform: scale(1.2); opacity: 1; }
+}
+
+.divider {
+    width: 35px;
+    height: 1px;
+    background-color: #ffd0d7;
+    margin: 0 auto 30px auto;
+}
+
+.poetic-text {
+    font-size: 14.5px;
+    line-height: 1.9;
+    color: #5c4d4a;
+    font-style: italic;
+    font-family: 'Georgia', serif;
+    margin-bottom: 40px;
+}
+
+.card-footer {
+    border-top: 1px solid rgba(255, 208, 215, 0.4);
+    padding-top: 20px;
+}
+
+.milestone-text {
+    font-size: 12px;
+    color: #ffa6b6;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+    text-transform: lowercase;
+}
+
+.love-tag {
+    font-size: 14px;
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    color: #ff758f;
+    font-weight: bold;
+}
+
+/* Floating Hearts Animation */
+.heart-shape {
+    position: absolute;
+    background-color: rgba(255, 117, 143, 0.2);
+    display: inline-block;
+    height: 20px;
+    width: 20px;
+    top: 100%;
+    transform: rotate(-45deg);
+    animation: floatUp 10s infinite linear;
+    z-index: 2;
+}
+
+.heart-shape:before, .heart-shape:after {
+    content: "";
+    background-color: rgba(255, 117, 143, 0.2);
+    border-radius: 50%;
+    height: 20px;
+    position: absolute;
+    width: 20px;
+}
+
+.heart-shape:before { top: -10px; left: 0; }
+.heart-shape:after { left: 10px; top: 0; }
+
+@keyframes floatUp {
+    0% { top: 100%; transform: translateY(0) rotate(-45deg) scale(0.5); opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 0.8; }
+    100% { top: -10%; transform: translateY(-150px) rotate(-25deg) scale(1.3); opacity: 0; }
+}
+
+.heart-shape:nth-child(1) { left: 10%; animation-delay: 0s; animation-duration: 9s; }
+.heart-shape:nth-child(2) { left: 25%; animation-delay: 2.5s; animation-duration: 12s; }
+.heart-shape:nth-child(3) { left: 45%; animation-delay: 5s; animation-duration: 10s; }
+.heart-shape:nth-child(4) { left: 65%; animation-delay: 1.5s; animation-duration: 14s; }
+.heart-shape:nth-child(5) { left: 80%; animation-delay: 6s; animation-duration: 11s; }
+.heart-shape:nth-child(6) { left: 92%; animation-delay: 3.5s; animation-duration: 13s; }
